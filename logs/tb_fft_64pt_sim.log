@@ -1,0 +1,150 @@
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Jun 15 11:34:52 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_fft_64pt_sim/xsim_script.tcl
+# xsim {tb_fft_64pt_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+=== FFT 64-pt Test ===
+[128000] FFT out[1]: re=0, im=0
+[132000] FFT out[2]: re=0, im=0
+[135000] FFT out[3]: re=0, im=0
+[138000] FFT out[4]: re=0, im=0
+[142000] FFT out[5]: re=0, im=0
+[145000] FFT out[6]: re=0, im=0
+[148000] FFT out[7]: re=0, im=0
+[152000] FFT out[8]: re=0, im=0
+[155000] FFT out[9]: re=0, im=0
+[158000] FFT out[10]: re=0, im=0
+[162000] FFT out[11]: re=0, im=0
+[165000] FFT out[12]: re=0, im=0
+[168000] FFT out[13]: re=0, im=0
+[172000] FFT out[14]: re=0, im=0
+[175000] FFT out[15]: re=0, im=0
+[178000] FFT out[16]: re=0, im=0
+[182000] FFT out[17]: re=0, im=0
+[185000] FFT out[18]: re=0, im=0
+[188000] FFT out[19]: re=0, im=0
+[192000] FFT out[20]: re=0, im=0
+[195000] FFT out[21]: re=0, im=0
+[198000] FFT out[22]: re=0, im=0
+[202000] FFT out[23]: re=0, im=0
+[205000] FFT out[24]: re=0, im=0
+[208000] FFT out[25]: re=0, im=0
+[212000] FFT out[26]: re=0, im=0
+[215000] FFT out[27]: re=0, im=0
+[218000] FFT out[28]: re=0, im=0
+[222000] FFT out[29]: re=0, im=0
+[225000] FFT out[30]: re=0, im=0
+[228000] FFT out[31]: re=0, im=0
+[232000] FFT out[32]: re=0, im=0
+[235000] FFT out[33]: re=0, im=0
+[238000] FFT out[34]: re=0, im=0
+[242000] FFT out[35]: re=0, im=0
+[245000] FFT out[36]: re=0, im=0
+[248000] FFT out[37]: re=0, im=0
+[252000] FFT out[38]: re=0, im=0
+[255000] FFT out[39]: re=0, im=0
+[258000] FFT out[40]: re=0, im=0
+[262000] FFT out[41]: re=0, im=0
+[265000] FFT out[42]: re=0, im=0
+[268000] FFT out[43]: re=0, im=0
+[272000] FFT out[44]: re=0, im=0
+[275000] FFT out[45]: re=0, im=0
+[278000] FFT out[46]: re=0, im=0
+[282000] FFT out[47]: re=0, im=0
+[285000] FFT out[48]: re=0, im=0
+[288000] FFT out[49]: re=0, im=0
+[292000] FFT out[50]: re=0, im=0
+[295000] FFT out[51]: re=0, im=0
+[298000] FFT out[52]: re=0, im=0
+[302000] FFT out[53]: re=0, im=0
+[305000] FFT out[54]: re=0, im=0
+[308000] FFT out[55]: re=0, im=0
+[312000] FFT out[56]: re=0, im=0
+[315000] FFT out[57]: re=0, im=0
+[318000] FFT out[58]: re=0, im=0
+[322000] FFT out[59]: re=0, im=0
+[325000] FFT out[60]: re=0, im=0
+[328000] FFT out[61]: re=0, im=0
+[332000] FFT out[62]: re=0, im=0
+[335000] FFT out[63]: re=0, im=0
+[338000] FFT out[64]: re=0, im=0
+FFT outputs received: 64
+RESULT: PASS
+
+=== IFFT 64-pt Test ===
+[3342000] FFT out[1]: re=0, im=0
+[3346000] FFT out[2]: re=0, im=0
+[3349000] FFT out[3]: re=0, im=0
+[3352000] FFT out[4]: re=0, im=0
+[3356000] FFT out[5]: re=0, im=0
+[3359000] FFT out[6]: re=-7, im=-6
+[3362000] FFT out[7]: re=0, im=0
+[3366000] FFT out[8]: re=0, im=0
+[3369000] FFT out[9]: re=0, im=0
+[3372000] FFT out[10]: re=5, im=-7
+[3376000] FFT out[11]: re=5, im=-7
+[3379000] FFT out[12]: re=0, im=0
+[3382000] FFT out[13]: re=0, im=0
+[3386000] FFT out[14]: re=0, im=0
+[3389000] FFT out[15]: re=0, im=0
+[3392000] FFT out[16]: re=0, im=0
+[3396000] FFT out[17]: re=0, im=7
+[3399000] FFT out[18]: re=6, im=5
+[3402000] FFT out[19]: re=0, im=0
+[3406000] FFT out[20]: re=0, im=0
+[3409000] FFT out[21]: re=0, im=0
+[3412000] FFT out[22]: re=5, im=1
+[3416000] FFT out[23]: re=5, im=-7
+[3419000] FFT out[24]: re=-8, im=0
+[3422000] FFT out[25]: re=-14, im=6
+[3426000] FFT out[26]: re=8, im=7
+[3429000] FFT out[27]: re=7, im=-1
+[3432000] FFT out[28]: re=0, im=0
+[3436000] FFT out[29]: re=0, im=0
+[3439000] FFT out[30]: re=7, im=-1
+[3442000] FFT out[31]: re=7, im=-1
+[3446000] FFT out[32]: re=0, im=0
+[3449000] FFT out[33]: re=0, im=0
+[3452000] FFT out[34]: re=0, im=0
+[3456000] FFT out[35]: re=0, im=0
+[3459000] FFT out[36]: re=0, im=0
+[3462000] FFT out[37]: re=0, im=0
+[3466000] FFT out[38]: re=-7, im=4
+[3469000] FFT out[39]: re=0, im=0
+[3472000] FFT out[40]: re=-5, im=-7
+[3476000] FFT out[41]: re=-13, im=-9
+[3479000] FFT out[42]: re=-3, im=11
+[3482000] FFT out[43]: re=4, im=6
+[3486000] FFT out[44]: re=0, im=0
+[3489000] FFT out[45]: re=0, im=0
+[3492000] FFT out[46]: re=7, im=-1
+[3496000] FFT out[47]: re=4, im=6
+[3499000] FFT out[48]: re=7, im=3
+[3502000] FFT out[49]: re=0, im=0
+[3506000] FFT out[50]: re=-8, im=-4
+[3509000] FFT out[51]: re=0, im=0
+[3512000] FFT out[52]: re=5, im=5
+[3516000] FFT out[53]: re=0, im=0
+[3519000] FFT out[54]: re=0, im=0
+[3522000] FFT out[55]: re=0, im=0
+[3526000] FFT out[56]: re=0, im=0
+[3529000] FFT out[57]: re=0, im=0
+[3532000] FFT out[58]: re=0, im=0
+[3536000] FFT out[59]: re=8, im=0
+[3539000] FFT out[60]: re=0, im=0
+[3542000] FFT out[61]: re=0, im=0
+[3546000] FFT out[62]: re=0, im=0
+[3549000] FFT out[63]: re=0, im=0
+[3552000] FFT out[64]: re=0, im=0
+IFFT outputs received: 64
+$finish called at time : 6469027 ps : File "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_fft_64pt.sv" Line 78
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Jun 15 11:34:55 2026...

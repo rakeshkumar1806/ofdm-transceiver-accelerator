@@ -1,0 +1,5 @@
+set_property SRC_FILE_INFO {cfile:C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/constraints/ofdm_timing.xdc rfile:../constraints/ofdm_timing.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:51 export:INPUT save:INPUT read:READ} [current_design]
+set_property IOB TRUE [get_ports -filter {DIRECTION == IN}]
+set_property src_info {type:XDC file:1 line:52 export:INPUT save:INPUT read:READ} [current_design]
+set_property IOB TRUE [get_ports -filter {DIRECTION == OUT}]

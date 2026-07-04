@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_async_fifo_cdc_sim/xsimk.exe -runall -simmode gui -wdb tb_async_fifo_cdc_sim.wdb -simrunnum 0 -socket 50560
+Design successfully loaded
+Design Loading Memory Usage: 10156 KB (Peak: 10156 KB)
+Design Loading CPU Usage: 93 ms
+Simulation completed
+Simulation Memory Usage: 12324 KB (Peak: 12324 KB)
+Simulation CPU Usage: 140 ms

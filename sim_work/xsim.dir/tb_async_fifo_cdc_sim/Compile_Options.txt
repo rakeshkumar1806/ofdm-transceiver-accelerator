@@ -1,0 +1,1 @@
+"work.tb_async_fifo_cdc" -s "tb_async_fifo_cdc_sim" -nolog -debug "typical" -relax 

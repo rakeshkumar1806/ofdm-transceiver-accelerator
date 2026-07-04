@@ -1,0 +1,23 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/async_fifo_cdc.sv,1781000517,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/skid_buffer.sv,,async_fifo_cdc,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv,1781000581,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv,,barrel_shifter,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv,1781000572,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv,,butterfly,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/cp_insertion.sv,1781000677,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/transposed_fir.sv,,cp_insertion,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/fft_64pt.sv,1781000631,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/cp_insertion.sv,,fft_64pt,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/ofdm_tx_top.sv,1781000891,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_ofdm_tx_top.sv,,ofdm_tx_top,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/pkg_ofdm.sv,1781000490,systemVerilog,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/cp_insertion.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/fft_64pt.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/ofdm_tx_top.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/qam_mapper.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/transposed_fir.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv;C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_ofdm_tx_top.sv,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sync_2ff.sv,,pkg_ofdm,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/qam_mapper.sv,1781000550,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv,,qam_mapper,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv,1781000630,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/fft_64pt.sv,,sdf_stage,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/skid_buffer.sv,1781000550,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/qam_mapper.sv,,skid_buffer,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sync_2ff.sv,1781000516,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/async_fifo_cdc.sv,,sync_2ff,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/transposed_fir.sv,1781000678,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/ofdm_tx_top.sv,,transposed_fir,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv,1781000580,systemVerilog,,C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv,,twiddle_rom,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_async_fifo_cdc.sv,1781000751,systemVerilog,,,,tb_async_fifo_cdc,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_cp_insertion.sv,1781000805,systemVerilog,,,,tb_cp_insertion,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_fft_64pt.sv,1781000791,systemVerilog,,,,tb_fft_64pt,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_ofdm_tx_top.sv,1781000751,systemVerilog,,,,tb_ofdm_tx_top,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_qam_mapper.sv,1781000781,systemVerilog,,,,tb_qam_mapper,,,,,,,,
+C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_transposed_fir.sv,1781000805,systemVerilog,,,,tb_transposed_fir,,,,,,,,

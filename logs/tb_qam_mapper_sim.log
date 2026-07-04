@@ -1,0 +1,42 @@
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Jun 15 11:34:38 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_qam_mapper_sim/xsim_script.tcl
+# xsim {tb_qam_mapper_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+--- BPSK Test ---
+  in=0 -> re=-512, im=0
+  in=1 -> re=512, im=0
+--- QPSK Test ---
+  in=0 -> re=-362, im=-362
+  in=1 -> re=362, im=-362
+  in=2 -> re=-362, im=362
+  in=3 -> re=362, im=362
+--- 16-QAM Test ---
+  in=0 -> re=-462, im=-462
+  in=1 -> re=-154, im=-462
+  in=2 -> re=462, im=-462
+  in=3 -> re=154, im=-462
+  in=4 -> re=-462, im=-154
+  in=5 -> re=-154, im=-154
+  in=6 -> re=462, im=-154
+  in=7 -> re=154, im=-154
+  in=8 -> re=-462, im=462
+  in=9 -> re=-154, im=462
+  in=a -> re=462, im=462
+  in=b -> re=154, im=462
+  in=c -> re=-462, im=154
+  in=d -> re=-154, im=154
+  in=e -> re=462, im=154
+  in=f -> re=154, im=154
+RESULT: PASS (manual inspection)
+$finish called at time : 321731 ps : File "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_qam_mapper.sv" Line 61
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Jun 15 11:34:41 2026...

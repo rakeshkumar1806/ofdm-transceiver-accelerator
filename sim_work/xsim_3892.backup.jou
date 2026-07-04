@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Jun 15 11:35:06 2026
+# Process ID         : 3892
+# Current directory  : C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/sim_work
+# Command line       : xsim.exe -nolog -mode tcl -source {xsim.dir/tb_transposed_fir_sim/xsim_script.tcl}
+# Log file           : 
+# Journal file       : C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/sim_work\xsim.jou
+# Running On         : DESKTOP-731RM5U
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-1230U
+# CPU Frequency      : 1690 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16858 MB
+# Swap memory        : 10200 MB
+# Total Virtual      : 27059 MB
+# Available Virtual  : 6924 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_transposed_fir_sim/xsim_script.tcl
+run -all

@@ -1,0 +1,59 @@
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Jun 15 11:35:06 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_transposed_fir_sim/xsim_script.tcl
+# xsim {tb_transposed_fir_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+=== Transposed FIR Filter Comparison ===
+
+--- Impulse Response: Set A (Narrow) ---
+  h[0] = 0 + j0
+  h[1] = 0 + j0
+  h[2] = 0 + j0
+  h[3] = 0 + j0
+
+--- Impulse Response: Set B (Medium) ---
+  h[0] = 0 + j0
+  h[1] = 0 + j0
+  h[2] = 0 + j0
+  h[3] = 0 + j0
+
+--- Impulse Response: Set C (Wide) ---
+  h[0] = 0 + j0
+  h[1] = 0 + j0
+  h[2] = 0 + j0
+  h[3] = 0 + j0
+
+--- Step Response: Set A (Narrow) ---
+  y[0] = 279
+  y[1] = 279
+  y[2] = 279
+  y[3] = 279
+
+--- Step Response: Set B (Medium) ---
+  y[0] = 257
+  y[1] = 257
+  y[2] = 257
+  y[3] = 257
+
+--- Step Response: Set C (Wide) ---
+  y[0] = 245
+  y[1] = 245
+  y[2] = 245
+  y[3] = 245
+
+=== FIR Comparison Complete ===
+Review impulse & step responses above to select best set.
+Set A: Most aggressive filtering (best for narrow-band)
+Set B: Balanced (recommended default)
+Set C: Least filtering (best for wide-band)
+$finish called at time : 2542175 ps : File "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_transposed_fir.sv" Line 103
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Jun 15 11:35:09 2026...

@@ -1,0 +1,1 @@
+"work.tb_fft_64pt" -s "tb_fft_64pt_sim" -nolog -debug "typical" -relax 

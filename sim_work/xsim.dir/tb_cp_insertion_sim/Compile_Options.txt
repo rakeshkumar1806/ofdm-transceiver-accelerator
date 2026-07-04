@@ -1,0 +1,1 @@
+"work.tb_cp_insertion" -s "tb_cp_insertion_sim" -nolog -debug "typical" -relax 

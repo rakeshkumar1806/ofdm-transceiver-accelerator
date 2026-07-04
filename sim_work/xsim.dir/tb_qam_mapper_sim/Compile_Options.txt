@@ -1,0 +1,1 @@
+"work.tb_qam_mapper" -s "tb_qam_mapper_sim" -nolog -debug "typical" -relax 

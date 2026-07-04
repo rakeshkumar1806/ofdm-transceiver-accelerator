@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Jun 14 22:28:56 2026
+# Process ID         : 29552
+# Current directory  : C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator
+# Command line       : vivado.exe -mode batch -source scripts/run_all.tcl
+# Log file           : C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/vivado.log
+# Journal file       : C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator\vivado.jou
+# Running On         : DESKTOP-731RM5U
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-1230U
+# CPU Frequency      : 1690 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16858 MB
+# Swap memory        : 10200 MB
+# Total Virtual      : 27059 MB
+# Available Virtual  : 5069 MB
+#-----------------------------------------------------------
+source scripts/run_all.tcl

@@ -1,0 +1,1 @@
+"work.tb_ofdm_tx_top" -s "tb_ofdm_tx_top_sim" -debug "typical" -relax 

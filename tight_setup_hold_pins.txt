@@ -1,0 +1,54 @@
++====================+===================+==========================================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                                      |
++====================+===================+==========================================================+
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[2]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_im_reg[8]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[11]/D  |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_re_reg[9]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[1].u_stage/stage3_re_reg[0]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[5]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[6]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_im_reg[7]/D  |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[2].u_stage/stage3_im_reg[6]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[0].u_stage/stage3_im_reg[0]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[5].u_stage/stage3_im_reg[4]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[3].u_stage/stage3_im_reg[7]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[3].u_stage/stage3_im_reg[2]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[5].u_stage/stage3_im_reg[2]/D   |
+| clk_core           | clk_core          | u_rx/u_cdc_in/rd_ptr_gray_reg[2]/D                       |
+| clk_core           | clk_core          | u_rx/u_cdc_in/rd_ptr_gray_reg[1]/D                       |
+| clk_core           | clk_core          | u_rx/u_cdc_in/rd_ptr_gray_reg[3]/D                       |
+| clk_core           | clk_core          | u_rx/u_cdc_in/rd_ptr_gray_reg[4]/D                       |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[3].u_stage/stage3_im_reg[6]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[10]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[8]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[4]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_re_reg[11]/D |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_re_reg[1]/D  |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[2].u_stage/stage3_im_reg[1]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[3].u_stage/stage3_im_reg[11]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[1].u_stage/stage3_re_reg[10]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[5].u_stage/stage3_im_reg[1]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_re_reg[2]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[0]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_im_reg[2]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[3].u_stage/stage3_im_reg[6]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_re_reg[11]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_re_reg[10]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[3]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_re_reg[10]/D |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[1]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[1].u_stage/stage3_re_reg[11]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[3].u_stage/stage3_im_reg[1]/D   |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[3].u_stage/stage3_im_reg[10]/D |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_im_reg[11]/D |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[3].u_stage/stage3_im_reg[1]/D  |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[1].u_stage/stage3_im_reg[5]/D  |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[3].u_stage/stage3_im_reg[5]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_re_reg[1]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[1].u_stage/stage3_re_reg[5]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_im_reg[7]/D   |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[5].u_stage/stage3_re_reg[11]/D  |
+| clk_core           | clk_core          | u_tx/u_ifft/gen_sdf_stage[2].u_stage/stage3_im_reg[11]/D |
+| clk_core           | clk_core          | u_rx/u_fft/gen_sdf_stage[2].u_stage/stage3_re_reg[2]/D   |
++--------------------+-------------------+----------------------------------------------------------+

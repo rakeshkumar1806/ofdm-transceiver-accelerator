@@ -1,0 +1,1 @@
+"work.tb_transposed_fir" -s "tb_transposed_fir_sim" -debug "typical" -relax 

@@ -1,0 +1,1 @@
+"work.tb_ofdm_transceiver" -s "tb_ofdm_transceiver_sim" -nolog -debug "typical" -relax 

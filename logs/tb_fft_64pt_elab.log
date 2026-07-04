@@ -1,0 +1,55 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:\AMDDesignTools\2025.2\Vivado\bin\unwrapped\win64.o\xelab.exe work.tb_fft_64pt -s tb_fft_64pt_sim -nolog -debug typical -relax 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/pkg_ofdm.sv" Line 5. Module pkg_ofdm doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/fft_64pt.sv" Line 6. Module fft_64pt_default doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv" Line 6. Module sdf_stage(DELAY_DEPTH=32) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv" Line 6. Module butterfly doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv" Line 6. Module twiddle_rom(NUM_TWIDDLES=32) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv" Line 6. Module barrel_shifter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv" Line 6. Module sdf_stage(STAGE=1,DELAY_DEPTH=16) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv" Line 6. Module butterfly doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv" Line 6. Module twiddle_rom(STAGE=1,NUM_TWIDDLES=16) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv" Line 6. Module barrel_shifter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv" Line 6. Module sdf_stage(STAGE=2,DELAY_DEPTH=8) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv" Line 6. Module butterfly doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv" Line 6. Module twiddle_rom(STAGE=2,NUM_TWIDDLES=8) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv" Line 6. Module barrel_shifter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv" Line 6. Module sdf_stage(STAGE=3,DELAY_DEPTH=4) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv" Line 6. Module butterfly doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv" Line 6. Module twiddle_rom(STAGE=3,NUM_TWIDDLES=4) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv" Line 6. Module barrel_shifter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv" Line 6. Module sdf_stage(STAGE=4,DELAY_DEPTH=2) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv" Line 6. Module butterfly doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv" Line 6. Module twiddle_rom(STAGE=4,NUM_TWIDDLES=2) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv" Line 6. Module barrel_shifter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv" Line 6. Module sdf_stage(STAGE=5,DELAY_DEPTH=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv" Line 6. Module butterfly doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv" Line 6. Module twiddle_rom(STAGE=5,NUM_TWIDDLES=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv" Line 6. Module barrel_shifter doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.pkg_ofdm
+Compiling module work.butterfly
+Compiling module work.twiddle_rom(NUM_TWIDDLES=32)
+Compiling module work.barrel_shifter
+Compiling module work.sdf_stage(DELAY_DEPTH=32)
+Compiling module work.twiddle_rom(STAGE=1,NUM_TWIDDLES...
+Compiling module work.sdf_stage(STAGE=1,DELAY_DEPTH=16...
+Compiling module work.twiddle_rom(STAGE=2,NUM_TWIDDLES...
+Compiling module work.sdf_stage(STAGE=2,DELAY_DEPTH=8)
+Compiling module work.twiddle_rom(STAGE=3,NUM_TWIDDLES...
+Compiling module work.sdf_stage(STAGE=3,DELAY_DEPTH=4)
+Compiling module work.twiddle_rom(STAGE=4,NUM_TWIDDLES...
+Compiling module work.sdf_stage(STAGE=4,DELAY_DEPTH=2)
+Compiling module work.twiddle_rom(STAGE=5,NUM_TWIDDLES...
+Compiling module work.sdf_stage(STAGE=5,DELAY_DEPTH=1)
+Compiling module work.fft_64pt_default
+Compiling module work.tb_fft_64pt
+Built simulation snapshot tb_fft_64pt_sim

@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_fft_64pt_sim/xsimk.exe -runall -simmode gui -wdb tb_fft_64pt_sim.wdb -simrunnum 0 -socket 52724
+Design successfully loaded
+Design Loading Memory Usage: 10252 KB (Peak: 10252 KB)
+Design Loading CPU Usage: 61 ms
+Simulation completed
+Simulation Memory Usage: 11620 KB (Peak: 11620 KB)
+Simulation CPU Usage: 171 ms

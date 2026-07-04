@@ -1,0 +1,45 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/pkg_ofdm.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sync_2ff.sv" into library work
+INFO: [VRFC 10-311] analyzing module sync_2ff
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/async_fifo_cdc.sv" into library work
+INFO: [VRFC 10-311] analyzing module async_fifo_cdc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/skid_buffer.sv" into library work
+INFO: [VRFC 10-311] analyzing module skid_buffer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/qam_mapper.sv" into library work
+INFO: [VRFC 10-311] analyzing module qam_mapper
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/butterfly.sv" into library work
+INFO: [VRFC 10-311] analyzing module butterfly
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/twiddle_rom.sv" into library work
+INFO: [VRFC 10-311] analyzing module twiddle_rom
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/barrel_shifter.sv" into library work
+INFO: [VRFC 10-311] analyzing module barrel_shifter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/sdf_stage.sv" into library work
+INFO: [VRFC 10-311] analyzing module sdf_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/fft_64pt.sv" into library work
+INFO: [VRFC 10-311] analyzing module fft_64pt
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/cp_insertion.sv" into library work
+INFO: [VRFC 10-311] analyzing module cp_insertion
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/transposed_fir.sv" into library work
+INFO: [VRFC 10-311] analyzing module transposed_fir
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/ofdm_tx_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module ofdm_tx_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/qam_demapper.sv" into library work
+INFO: [VRFC 10-311] analyzing module qam_demapper
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/cp_removal.sv" into library work
+INFO: [VRFC 10-311] analyzing module cp_removal
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/rx_schmidl_cox.sv" into library work
+INFO: [VRFC 10-311] analyzing module rx_schmidl_cox
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/rx_cfo_rotator.sv" into library work
+INFO: [VRFC 10-311] analyzing module rx_cfo_rotator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/rx_channel_equalizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module rx_channel_equalizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/ofdm_rx_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module ofdm_rx_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/preamble_rom.sv" into library work
+INFO: [VRFC 10-311] analyzing module preamble_rom
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/tx_framer.sv" into library work
+INFO: [VRFC 10-311] analyzing module tx_framer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/rtl/ofdm_transceiver_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module ofdm_transceiver_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/nagar/.gemini/antigravity/scratch/ofdm_accelerator/tb/tb_transposed_fir.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_transposed_fir
